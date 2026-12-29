@@ -1,0 +1,13 @@
+{
+  "name": "psychologie-for-every-boy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A psychology-informed self-reflection tool for people-pleasing, weak boundaries and unspoken expectations.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test"
+  }
+}

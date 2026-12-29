@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- No network requests from scripts: entries cannot be sent anywhere. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Selbstreflexion zu People-Pleasing, Grenzen und unausgesprochenen Erwartungen.">
+  <title>Psychologie for Every Boy</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <strong class="brand">Psychologie for Every Boy</strong>
+    <div class="top-actions">
+      <button type="button" class="quiet" id="language"></button>
+      <button type="button" class="help-button" id="help"></button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+  <noscript>Diese Seite braucht JavaScript. This page needs JavaScript.</noscript>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
